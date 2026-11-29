@@ -30,6 +30,14 @@ export default function Coding() {
         <p>Algorithm solutions and structured notes on linked lists, sorting, and binary search.</p>
         <span className="portal-card-link">Explore LeetCode</span>
       </Link>
+      <a
+        className="portal-card"
+        href="https://github.com/Lawson-Dong/Deep-ML-solution"
+      >
+        <h2>Deep-ML Solutions</h2>
+        <p>PyTorch solutions for machine learning problems, with explanations of the math and notes on what I learned.</p>
+        <span className="portal-card-link">View on GitHub</span>
+      </a>
     </main>
   );
 }
