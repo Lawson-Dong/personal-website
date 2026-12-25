@@ -3,7 +3,7 @@ import styles from './projects.module.css';
 
 export const metadata = {
   title: 'Machine Learning and Deep Learning Projects',
-  description: 'WaterPipe AI, nano-GPT, PyTorch notebooks, and Kaggle experiments.',
+  description: 'WaterPipe AI for embodied AI and world models, nano-GPT, PyTorch notebooks, and Kaggle experiments.',
 };
 
 const notebooksUrl = 'https://github.com/Lawson-Dong/personal-website/blob/main/notebooks/';
@@ -69,16 +69,12 @@ export default function MachineLearningProjects() {
       </header>
       <section className={styles.section} aria-labelledby="waterpipe">
         <div className={styles.sectionHead}>
-          <h2 id="waterpipe">WaterPipe AI — Data infrastructure for embodied AI</h2>
+          <h2 id="waterpipe">WaterPipe AI — Data for embodied AI and world models</h2>
         </div>
         <p className={styles.groupCopy}>
-          Two robot arms can get a cube to the same target by passing it in midair or
-          setting it down between grasps. To tell those trajectories apart, WaterPipe AI
-          records each arm’s grasp and the cube’s height throughout the episode.
-          The pipeline collects trajectories in ManiSkill 3 and MuJoCo, saves them
-          to HDF5, and <a href="https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra#offline-validation">checks the handoff offline</a>.
-          A valid midair transfer requires both arms to hold the cube together for
-          at least two consecutive frames before the second arm takes over.
+          We’re developing an industrial-grade data pipeline to provide diverse, high-quality datasets for training embodied AI systems and world models.
+          The current pipeline records single-arm and dual-arm tasks with Franka Panda and UR5 robots
+          in ManiSkill 3 and MuJoCo. It stores each episode in HDF5 and <a href="https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra#offline-validation">validates the recording offline</a>.
         </p>
         <div className={styles.actions}>
           <a className={styles.primary} href="https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra" target="_blank" rel="noopener noreferrer">

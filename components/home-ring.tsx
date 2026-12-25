@@ -33,7 +33,7 @@ const sections = [
     label: 'Machine Learning and Deep Learning Projects',
     href: '/machine-learning-deep-learning-projects',
     id: 'machine-learning-cognitive-science',
-    description: 'Robot data pipelines, nano-GPT, PyTorch notebooks, and Kaggle projects.',
+    description: 'WaterPipe AI for embodied AI and world models, nano-GPT, and PyTorch experiments.',
   },
   {
     label: 'About',
