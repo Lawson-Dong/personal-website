@@ -9,7 +9,7 @@ const sections = [
     label: 'Research',
     href: '/research',
     id: 'research',
-    description: 'Investigating neural representations, their geometry, and how they evolve across layers.',
+    description: 'AI algorithm research, from modeling rare losses to analyzing pretrained ResNets.',
   },
   {
     label: 'Coding',
@@ -33,7 +33,7 @@ const sections = [
     label: 'Machine Learning and Deep Learning Projects',
     href: '/machine-learning-deep-learning-projects',
     id: 'machine-learning-cognitive-science',
-    description: 'PyTorch course notebooks, neural network experiments, and Kaggle projects.',
+    description: 'Robot data pipelines, nano-GPT, PyTorch notebooks, and Kaggle projects.',
   },
   {
     label: 'About',

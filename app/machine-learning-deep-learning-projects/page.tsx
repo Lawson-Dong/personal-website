@@ -3,7 +3,7 @@ import styles from './projects.module.css';
 
 export const metadata = {
   title: 'Machine Learning and Deep Learning Projects',
-  description: 'PyTorch course notebooks, neural network experiments, the Kaggle Digit Recognizer project, and nano-GPT.',
+  description: 'WaterPipe AI, nano-GPT, PyTorch notebooks, and Kaggle experiments.',
 };
 
 const notebooksUrl = 'https://github.com/Lawson-Dong/personal-website/blob/main/notebooks/';
@@ -67,6 +67,27 @@ export default function MachineLearningProjects() {
       <header className={styles.intro}>
         <h1 className="portal-title">Machine Learning and Deep Learning Projects</h1>
       </header>
+      <section className={styles.section} aria-labelledby="waterpipe">
+        <div className={styles.sectionHead}>
+          <h2 id="waterpipe">WaterPipe AI — Data infrastructure for embodied AI</h2>
+        </div>
+        <p className={styles.groupCopy}>
+          Two robot arms can get a cube to the same target by passing it in midair or
+          setting it down between grasps. To tell those trajectories apart, WaterPipe AI
+          records each arm’s grasp and the cube’s height throughout the episode.
+          The pipeline collects trajectories in ManiSkill 3 and MuJoCo, saves them
+          to HDF5, and <a href="https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra#offline-validation">checks the handoff offline</a>.
+          A valid midair transfer requires both arms to hold the cube together for
+          at least two consecutive frames before the second arm takes over.
+        </p>
+        <div className={styles.actions}>
+          <a className={styles.primary} href="https://github.com/Lawson-Dong/WaterPipe-AI-Data-Infra" target="_blank" rel="noopener noreferrer">
+            <Code2 aria-hidden="true" />
+            <span>View WaterPipe AI on GitHub</span>
+            <ArrowUpRight aria-hidden="true" />
+          </a>
+        </div>
+      </section>
       <section className={styles.section} aria-labelledby="pytorch-course">
         <div className={styles.sectionHead}>
           <h2 id="pytorch-course">Learn PyTorch Course Series</h2>

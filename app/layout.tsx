@@ -7,10 +7,13 @@ import './portal.css';
 import { SiteCursor } from '@/components/site-cursor';
 import './cursor.css';
 
+const title = 'Lawson Dong — AI Algorithms & Embodied AI Data Infrastructure';
+const description = 'Lawson Dong’s field notes on AI algorithms and data infrastructure for embodied AI. Projects include WaterPipe AI, TailNet, and experiments with pretrained ResNets.';
+
 export const metadata: Metadata = {
-  title: { default: 'Lawson Dong — Physics & Cognitive Science', template: '%s — Lawson Dong' },
-  description: 'Research notebook of Lawson Dong, an undergraduate studying physics and cognitive science at UC San Diego. Exploring neural representations, learning dynamics, and AI.',
-  openGraph: { title: 'Lawson Dong — Physics & Cognitive Science', description: 'An evolving research notebook on intelligence and its internal mechanisms.', type: 'website' },
+  title: { default: title, template: '%s — Lawson Dong' },
+  description,
+  openGraph: { title, description, type: 'website' },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

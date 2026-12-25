@@ -65,3 +65,16 @@
     text-align: center;
   }
 }
+
+.home-projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+.home-projects a { padding: 3px 0; }
+.home-projects a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 4px; }
+.about-copy p a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }

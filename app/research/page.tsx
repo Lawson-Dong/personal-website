@@ -6,6 +6,29 @@ export default function Research() {
   return (
     <main className="section shell" id="research">
       <h1 className="portal-title">Research</h1>
+      <article className="research-project" aria-labelledby="tailnet">
+        <h2 id="tailnet">TailNet — Modeling rare losses</h2>
+        <p className="research-summary">
+          How likely is tomorrow’s loss to exceed a given threshold? If it does, how
+          large might the excess be? TailNet estimates these quantities in two stages.
+          A neural network predicts the probability of crossing the threshold. A gated
+          mixture of two generalized Pareto distributions models the size of the excess,
+          adjusting the weight of the heavier tail as market conditions change.
+        </p>
+        <p className="research-actions">
+          <a
+            className="research-repo-link"
+            href="https://github.com/Lawson-Dong/Dynamic-correction-of-GPD-distribution-DL/blob/Deep-Learning-Model/tail_model.py"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span className="research-repo-icon" aria-hidden="true">
+              <Github size={17} />
+            </span>
+            <span>View the inference code on GitHub</span>
+          </a>
+        </p>
+      </article>
       <article className="research-project" aria-labelledby="resnet-anisotropy">
         <h2 id="resnet-anisotropy">
           Depth-Associated Late-Stage Representational Anisotropy in Pretrained ResNets
@@ -38,6 +61,7 @@ export default function Research() {
           margin-block: clamp(2rem, 5vw, 3.75rem) clamp(3rem, 7vw, 6rem);
         }
         #research .research-project h2 {
+          scroll-margin-top: 90px;
           margin: 0;
           font-size: clamp(1.5rem, 3vw, 2.25rem);
           line-height: 1.2;

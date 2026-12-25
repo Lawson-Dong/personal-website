@@ -18,7 +18,7 @@ export function Sidebar() {
         Do you understand what you built, and can you stand behind it?
       </p>
       <div className="sidebar-foot">
-        <span>PHYSICS × INTELLIGENCE</span>
+        <span>ALGORITHMS × ROBOTICS</span>
         <p>Learning, experimenting,<br/>and making things.</p>
         <Link href="/lost">A quieter corner ♪</Link>
       </div>
